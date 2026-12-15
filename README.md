@@ -1,2 +1,2 @@
-# Kelas-Seni-Galunggung
+# Kelas
 Kelas Khusus yang niat latihan aja
